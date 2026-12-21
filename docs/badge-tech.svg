@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="135" height="26" role="img" aria-label="Preact: TypeScript">
+  <clipPath id="r"><rect width="135" height="26" rx="6"/></clipPath>
+  <g clip-path="url(#r)"><rect width="56" height="26" fill="#1b2023"/><rect x="56" width="79" height="26" fill="#ff9360"/></g>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="middle"><text x="28.0" y="17" fill="#f1ebdf">Preact</text><text x="95.5" y="17" fill="#14181a" font-weight="600">TypeScript</text></g>
+</svg>
