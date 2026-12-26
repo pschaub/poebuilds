@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="159" height="26" role="img" aria-label="Test coverage: 100 %">
+  <clipPath id="r"><rect width="159" height="26" rx="6"/></clipPath>
+  <g clip-path="url(#r)"><rect width="106" height="26" fill="#1b2023"/><rect x="106" width="53" height="26" fill="#a9d46a"/></g>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="middle"><text x="53.0" y="17" fill="#f1ebdf">Test coverage</text><text x="132.5" y="17" fill="#14181a" font-weight="600">100 %</text></g>
+</svg>

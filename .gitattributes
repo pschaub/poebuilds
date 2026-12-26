@@ -1,0 +1,5 @@
+* text=auto eol=lf
+# Originale Dateiformate und Zeilenenden der Website bewahren
+public/** -text
+*.zip binary
+*.filter -text

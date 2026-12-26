@@ -1,0 +1,31 @@
+# Lokale Arbeitsstände
+.local/
+*.zip
+
+# Lokale Konfiguration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+.npmrc
+
+# Werkzeuge und Tests
+node_modules/
+dist/
+coverage/
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Prüfberichte
+reports/
+.stryker-tmp/
+test-results/

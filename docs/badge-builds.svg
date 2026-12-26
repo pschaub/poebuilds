@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="88" height="26" role="img" aria-label="Builds: 85">
+  <clipPath id="r"><rect width="88" height="26" rx="6"/></clipPath>
+  <g clip-path="url(#r)"><rect width="55" height="26" fill="#1b2023"/><rect x="55" width="33" height="26" fill="#e5c181"/></g>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif" font-size="12" text-anchor="middle"><text x="27.5" y="17" fill="#f1ebdf">Builds</text><text x="71.5" y="17" fill="#14181a" font-weight="600">85</text></g>
+</svg>
